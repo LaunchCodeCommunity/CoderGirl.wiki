@@ -1,7 +1,7 @@
 
 ![](https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xfa1/v/t1.0-9/10300006_749718185063711_3747207898369107026_n.png?oh=9438941ff14c2f1f066ca13b53d671c4&oe=55811D88&__gda__=1435084990_4d8c4d0d86f31fe7588a3f3866c2d394)
 
-# Welcome to the LaunchCoderGirl Wiki! # 
+# Welcome to the LaunchCoderGirl Wiki! 
 
 ##### This is the place to get your fix of CoderGirl Info! #####
 
