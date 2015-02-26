@@ -9,4 +9,12 @@ LaunchCoderGirl is a LaunchCode community program that is an all-women's program
 
 We meet every Wednesday @ 4240 Duncan Ave, St. Louis, MO on the 2nd floor in the Cortex Innovation Community (CIC) from 6 p.m. to 8 p.m.
 
-### CoderGirl Exploration
+### CoderGirl Topic Exploration 
+
+CoderGirls are exploring a variety of topics these include but are not limited to:
+* Harvard's CS50 Introduction to Computer Science Course
+* Java with Jenny! An Introductory Course to Java with one of our very own CoderGirl Mentors, Jenny Brown
+* Microcomputers/Arduino/Raspberry Pi demos
+* SQL Server Programming and Databases
+
+Come Join Us!
