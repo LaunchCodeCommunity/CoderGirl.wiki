@@ -7,8 +7,6 @@
 
 LaunchCoderGirl is a LaunchCode community program that is an all-women's programming meet-up that provides a space for women to explore topics in programming and be supported by a community of like-minded women in tech.  We are amplifying the voice of women in this field and are dedicated to providing you them with career opportunities in technology and programming.
 
-We meet every Wednesday @ 4240 Duncan Ave, St. Louis, MO on the 2nd floor in the Cortex Innovation Community (CIC) from 6 p.m. to 8 p.m.
-
 ### CoderGirl Topic Exploration 
 
 CoderGirls are exploring a variety of topics these include but are not limited to:
@@ -17,4 +15,6 @@ CoderGirls are exploring a variety of topics these include but are not limited t
 * Microcomputers/Arduino/Raspberry Pi demos
 * SQL Server Programming and Databases
 
-Come Join Us!
+We are lucky to have mentors who are tech professionals right here in St. Louis, we can help guide you on the path to a new hobby, interest, or career!
+
+Come Join us! We meet every Wednesday @ 4240 Duncan Ave, St. Louis, MO on the 2nd floor in the Cortex Innovation Community (CIC) from 6 p.m. to 8 p.m.
