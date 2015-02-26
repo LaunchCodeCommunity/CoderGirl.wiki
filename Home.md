@@ -1,5 +1,10 @@
+
+![](https://fbcdn-sphotos-b-a.akamaihd.net/hphotos-ak-xfa1/v/t1.0-9/10300006_749718185063711_3747207898369107026_n.png?oh=9438941ff14c2f1f066ca13b53d671c4&oe=55811D88&__gda__=1435084990_4d8c4d0d86f31fe7588a3f3866c2d394)
+
 # Welcome to the LaunchCoderGirl Wiki! #
 
 ##### This is the place to get your fix of CoderGirl Info! #####
 
-LaunchCoderGirl is a LaunchCode community program that encourages and embraces women who currently work in technology or aspire to be tech professionals and experts. We are an all women's programming meetup who meets at 4240 Duncan Ave, St. Louis, MO on the 2nd floor in the Cortex Innovation Community (CIC) every Wednesday 6 p.m. to 8 p.m.
+LaunchCoderGirl is a LaunchCode community program that is an all-women's programming meet-up that provides a space for women to explore topics in programming and be supported by a community of like-minded women in tech.  We are amplifying the voice of women in this field and are dedicated to providing you them with career opportunities in technology and programming.
+
+We meet every Wednesday @ 4240 Duncan Ave, St. Louis, MO on the 2nd floor in the Cortex Innovation Community (CIC) from 6 p.m. to 8 p.m.
