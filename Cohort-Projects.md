@@ -1,6 +1,6 @@
 What are cohort projcets? 
 
-## Requirements
+## Cohorts
 
 [[CS50 Project]] 
 
