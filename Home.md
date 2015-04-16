@@ -10,11 +10,11 @@ LaunchCoderGirl is a LaunchCode community program that is an all-women's program
 ### CoderGirl Topic Exploration 
 
 CoderGirls are exploring a variety of topics these include but are not limited to:
-### [[Harvard's CS50 Introduction to Computer Science Course]]
-### Java with Jenny! An Introductory Course to Java with one of our very own CoderGirl Mentors, Jenny Brown
-### Microcomputers/Arduino/Raspberry Pi demos
-### SQL Server Programming and Databases
-### [[Cohort Projects]]
+* [[Harvard's CS50 Introduction to Computer Science Course]]
+* Java with Jenny! An Introductory Course to Java with one of our very own CoderGirl Mentors, Jenny Brown
+* Microcomputers/Arduino/Raspberry Pi demos
+* SQL Server Programming and Databases
+* [[Cohort Projects]]
 
 We are lucky to have mentors who are tech professionals right here in St. Louis, we can help guide you on the path to a new hobby, interest, or career!
 
