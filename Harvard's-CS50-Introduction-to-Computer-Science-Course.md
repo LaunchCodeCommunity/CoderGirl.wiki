@@ -11,11 +11,11 @@ Here is a list of helpful things.
 Watch this [video]() by Ben about all the awesome resources available.
 
 ### Getting the Most Out of CS50
-* [Study Resources by Ben]() -_video_
+* [Study Resources by Ben]() - _video_
     * Transcript: []()
-* [Navigating CS50 Edx Video Resources (Lectures, Shorts, Walkthroughs, Sections) by Ben]() -_video_
+* [Navigating CS50 Edx Video Resources (Lectures, Shorts, Walkthroughs, Sections) by Ben]() - _video_
     * Transcript: []()
-* [Dealing with Sample Source Code by Ben]() -_video_
+* [Dealing with Sample Source Code by Ben]() - _video_
     * Transcript: []()
 
 ### Working with C
