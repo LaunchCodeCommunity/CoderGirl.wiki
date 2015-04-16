@@ -4,6 +4,7 @@ Sign up at [Edx](https://www.edx.org/course/introduction-computer-science-harvar
 
 ## What does Coder Girl Provide?
 
+
 ## Resources
 Here is a list of helpful things.
 
@@ -16,6 +17,15 @@ Watch this [video]() by Ben about all the awesome resources available.
     * Transcript: []()
 * [Dealing with Sample Source Code by Ben]()
     * Transcript: []()
+
+### Working with C
+
+GDB, the C Debugger by Ben
+* [Overview]() - video
+* [Breakpoints]() - video
+* [Run Commands]() - video
+* [Variable Values]() - video
+* [GDB Cheat Sheet by Ben]() - PDF
 
 
 ## Contact Info
