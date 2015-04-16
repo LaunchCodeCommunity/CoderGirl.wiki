@@ -10,9 +10,19 @@ Here is a list of helpful things.
 Watch this [video]() by Ben about all the awesome resources available.
 
 ### Getting the Most Out of CS50
-* Video: [Study Resources by Ben]()
+* [Study Resources by Ben]()
     * Transcript: []()
-* Video: [Navigating CS50 Edx Video Resources (Lectures, Shorts, Walkthroughs, Sections) by Ben]() 
+* [Navigating CS50 Edx Video Resources (Lectures, Shorts, Walkthroughs, Sections) by Ben]() 
+    * Transcript: []()
+* [Dealing with Sample Source Code by Ben]()
     * Transcript: []()
 
+
 ## Contact Info
+
+Organizer: Crystal
+
+Mentors:
+* a
+* b
+* c
