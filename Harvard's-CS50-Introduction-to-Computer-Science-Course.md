@@ -12,18 +12,18 @@ Watch this [video]() by Ben about all the awesome resources available.
 
 ### Getting the Most Out of CS50
 * [Study Resources by Ben]() - _video_
-    * Transcript: []()
-* [Navigating CS50 Edx Video Resources (Lectures, Shorts, Walkthroughs, Sections) by Ben]() - _video_
-    * Transcript: []()
-* [Dealing with Sample Source Code by Ben]() - _video_
-    * Transcript: []()
+    * [Transcript]()
+* [Navigating CS50 Edx Video Resources (Lectures, Shorts, Walkthroughs, Sections) by Ben](https://www.youtube.com/watch?v=hP1qLgU1Kug) - _video_
+    * [Transcript](https://www.youtube.com/watch?v=hP1qLgU1Kug)
+* [Dealing with Sample Source Code by Ben](https://www.youtube.com/watch?v=nHPO1PL6e-E) - _video_
+    * [Transcript]()
 
 ### Working with C
 
 GDB, the C Debugger by Ben
-* [Overview]() - _video_
-* [Breakpoints]() - _video_
-* [Run Commands]() - _video_
+* [Overview](https://www.youtube.com/watch?v=dY6izx3OIB4) - _video_
+* [Breakpoints](https://www.youtube.com/watch?v=qpWUym48xeo) - _video_
+* [Run Commands](https://www.youtube.com/watch?v=wzNis0kYLkM) - _video_
 * [Variable Values]() - _video_
 * [GDB Cheat Sheet by Ben]() - _PDF_
 
