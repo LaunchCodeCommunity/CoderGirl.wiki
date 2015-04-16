@@ -1,7 +1,9 @@
-CS50 (Computer Science 50) is an on-campus and online introductory course on computer science from Harvard. The course material is available for free with a range of certificates available for a fee.
+"CS50 (Computer Science 50) is an on-campus and online introductory course on computer science from Harvard. The course material is available for free with a range of certificates available for a fee." -http://en.wikipedia.org/wiki/CS50
 
-##here is what you do here
+Sign up at Edx.
 
-##here are some resources
+## What does Coder Girl Provide?
 
-##here is the contact info
+## Resources
+
+## Contact Info
