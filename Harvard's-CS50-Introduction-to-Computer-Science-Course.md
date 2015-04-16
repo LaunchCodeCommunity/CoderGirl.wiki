@@ -11,21 +11,21 @@ Here is a list of helpful things.
 Watch this [video]() by Ben about all the awesome resources available.
 
 ### Getting the Most Out of CS50
-* [Study Resources by Ben]()
+* [Study Resources by Ben]() -_video_
     * Transcript: []()
-* [Navigating CS50 Edx Video Resources (Lectures, Shorts, Walkthroughs, Sections) by Ben]() 
+* [Navigating CS50 Edx Video Resources (Lectures, Shorts, Walkthroughs, Sections) by Ben]() -_video_
     * Transcript: []()
-* [Dealing with Sample Source Code by Ben]()
+* [Dealing with Sample Source Code by Ben]() -_video_
     * Transcript: []()
 
 ### Working with C
 
 GDB, the C Debugger by Ben
-* [Overview]() - video
-* [Breakpoints]() - video
-* [Run Commands]() - video
-* [Variable Values]() - video
-* [GDB Cheat Sheet by Ben]() - PDF
+* [Overview]() - _video_
+* [Breakpoints]() - _video_
+* [Run Commands]() - _video_
+* [Variable Values]() - _video_
+* [GDB Cheat Sheet by Ben]() - _PDF_
 
 
 ## Contact Info
