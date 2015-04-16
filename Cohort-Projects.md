@@ -2,16 +2,12 @@ What are cohort projcets?
 
 ## Requirements
 
-### CS50 Project
-Pset 3 and Week 6 Lecture. 
+### [CS50 Project] 
 
-### Java with Jenny Project
-1. aoeu
-2. aoeu
-3. aoeu
+### [Java with Jenny Project]
 
-### Web Dev Project 
-
+### [Web Dev Project]
+Making a interactive website haosetuhasoneuhsnaoeh uaohe usaoe .
 ## Expectations
 
 ## Timeline
