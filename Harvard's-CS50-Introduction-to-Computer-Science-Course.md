@@ -6,11 +6,11 @@ Sign up at [Edx](https://www.edx.org/course/introduction-computer-science-harvar
 
 
 ## Resources
-Here is a list of some things you may find  helpful.
+Here is a list of some things you may find useful.
 
 ### Getting the Most Out of CS50
-* [Study Resources by Ben](https://www.youtube.com/watch?v=JQ9eAapJFnA) - _video_
-    * [Transcript]()
+* [CS50's "Study" Resource](https://www.youtube.com/watch?v=JQ9eAapJFnA) - _video_
+    * [Transcript](https://docs.google.com/document/d/1GPJGFcH_pharyn6WyiMq7JmnLE9hGGDbjyifJf4Jxbw/edit?usp=sharing)
 * [Navigating CS50 Edx Video Resources (Lectures, Shorts, Walkthroughs, Sections) by Ben](https://www.youtube.com/watch?v=hP1qLgU1Kug) - _video_
     * [Transcript](https://www.youtube.com/watch?v=hP1qLgU1Kug)
 * [Dealing with Sample Source Code by Ben](https://www.youtube.com/watch?v=nHPO1PL6e-E) - _video_
