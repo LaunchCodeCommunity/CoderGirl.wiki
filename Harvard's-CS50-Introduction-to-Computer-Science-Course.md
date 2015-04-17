@@ -17,8 +17,8 @@ Please bear with me!  What is provided below is still under construction.  Thank
 
 ### Working with C
 
-GDB, the C Debugger by Ben
-The videos are meant to give some clarity to the GDB Cheat Sheet
+GDB, the C Debugger by Ben  
+The videos are meant to give some clarity to the GDB Cheat Sheet  
 The GDB Cheat Sheet is an attempt to present, as simply as possible, the GDB commands I found most useful
 * [Overview](https://www.youtube.com/watch?v=dY6izx3OIB4) - _video_
 * [Breakpoints](https://www.youtube.com/watch?v=qpWUym48xeo) - _video_
