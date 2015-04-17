@@ -7,7 +7,8 @@ Sign up at [Edx](https://www.edx.org/course/introduction-computer-science-harvar
 
 ## Resources
 Here is a list of some things you may find useful.  
-Please bear with me!  What is provided below is still under construction.    Thanks, Ben
+Please bear with me!  What is provided below is still being refined.  
+Thanks, Ben
 
 ### Getting the Most Out of CS50
 * [CS50's "Study" Resource](https://www.youtube.com/watch?v=JQ9eAapJFnA) - _video_
