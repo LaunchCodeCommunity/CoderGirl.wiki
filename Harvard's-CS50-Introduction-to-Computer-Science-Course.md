@@ -12,7 +12,7 @@ Here is a list of some things you may find useful.
 * [CS50's "Study" Resource](https://www.youtube.com/watch?v=JQ9eAapJFnA) - _video_
     * [Transcript](https://docs.google.com/document/d/1GPJGFcH_pharyn6WyiMq7JmnLE9hGGDbjyifJf4Jxbw/edit?usp=sharing)
 * [Transcripts for CS50 Edx Video Resources (Lectures, Shorts, Walkthroughs, Sections) by Ben](https://www.youtube.com/watch?v=hP1qLgU1Kug) - _video_
-* [Accessing Source Code examples from the videos](https://www.youtube.com/watch?v=nHPO1PL6e-E) - _video_
+* [Accessing Source Code examples from the Lecture / Walkthrough videos](https://www.youtube.com/watch?v=nHPO1PL6e-E) - _video_
 
 ### Working with C
 
