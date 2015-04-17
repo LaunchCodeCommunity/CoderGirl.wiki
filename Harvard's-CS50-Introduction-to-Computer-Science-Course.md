@@ -11,7 +11,7 @@ Please bear with me!  What is provided below is still under construction.  Thank
 
 ### Getting the Most Out of CS50
 * [CS50's "Study" Resource](https://www.youtube.com/watch?v=JQ9eAapJFnA) - _video_
-    * [Transcript](https://docs.google.com/document/d/1GPJGFcH_pharyn6WyiMq7JmnLE9hGGDbjyifJf4Jxbw/edit?usp=sharing)
+    * [Transcript](https://docs.google.com/document/d/1GPJGFcH_pharyn6WyiMq7JmnLE9hGGDbjyifJf4Jxbw/edit?usp=sharing) of the above video
 * [Transcripts for CS50 Edx Video Resources (Lectures, Shorts, Walkthroughs, Sections) by Ben](https://www.youtube.com/watch?v=hP1qLgU1Kug) - _video_
 * [Accessing Source Code examples from the Lecture / Walkthrough videos](https://www.youtube.com/watch?v=nHPO1PL6e-E) - _video_
 
