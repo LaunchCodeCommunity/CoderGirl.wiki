@@ -7,6 +7,7 @@ Sign up at [Edx](https://www.edx.org/course/introduction-computer-science-harvar
 
 ## Resources
 Here is a list of some things you may find useful.
+Please bear with me!  What is provided below is still under construction.  Thanks, Ben
 
 ### Getting the Most Out of CS50
 * [CS50's "Study" Resource](https://www.youtube.com/watch?v=JQ9eAapJFnA) - _video_
@@ -17,9 +18,11 @@ Here is a list of some things you may find useful.
 ### Working with C
 
 GDB, the C Debugger by Ben
+The videos are meant to give some clarity to the GDB Cheat Sheet
+The GDB Cheat Sheet is an attempt to present, as simply as possible, the GDB commands I found most useful
 * [Overview](https://www.youtube.com/watch?v=dY6izx3OIB4) - _video_
 * [Breakpoints](https://www.youtube.com/watch?v=qpWUym48xeo) - _video_
-* [Run Commands](https://www.youtube.com/watch?v=wzNis0kYLkM) - _video_
+* [Run Commands / Stepping through your code](https://www.youtube.com/watch?v=wzNis0kYLkM) - _video_
 * [Variable Values]() - _video_
 * [GDB Cheat Sheet by Ben]() - _PDF_
 
