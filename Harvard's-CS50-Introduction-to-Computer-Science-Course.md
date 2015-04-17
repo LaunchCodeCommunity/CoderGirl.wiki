@@ -24,8 +24,8 @@ The GDB Cheat Sheet is an attempt to present, as simply as possible, the GDB com
 * [Overview](https://www.youtube.com/watch?v=dY6izx3OIB4) - _video_
 * [Breakpoints](https://www.youtube.com/watch?v=qpWUym48xeo) - _video_
 * [Run Commands / Stepping through your code](https://www.youtube.com/watch?v=wzNis0kYLkM) - _video_
-* [Variable Values]() - _video_
-* [GDB Cheat Sheet by Ben]() - _PDF_
+* [Variable Values](https://www.youtube.com/watch?v=7nJ4Ge8zXBQ) - _video_
+* [GDB Cheat Sheet by Ben](https://docs.google.com/document/d/1PxVhi4YgptpsVFSgXOtvJg4rI7_budg89zsB7Q1NONo/edit?usp=sharing) - _PDF_
 
 
 ## Contact Info
