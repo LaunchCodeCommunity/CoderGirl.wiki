@@ -11,11 +11,15 @@ LaunchCoderGirl is a LaunchCode community program that is an all-women's program
 
 CoderGirls are exploring a variety of topics these include but are not limited to:
 * [[Harvard's CS50 Introduction to Computer Science Course]]
-* Java with Jenny! An Introductory Course to Java with one of our very own CoderGirl Mentors, Jenny Brown
-* Microcomputers/Arduino/Raspberry Pi demos
-* SQL Server Programming and Databases
-* [[Cohort Projects]]
+* [[Java with Jenny! An Introductory Course to Java with CoderGirl Mentor Jenny Brown]]
+* [[Hardware Hackers with Arduinos]]
+* [[SQL Servers and Databases with CoderGirl Mentor Kathi Kellenberger]]
+* [[Web Development and Design with CoderGirl Mentors Helena, Rachel, and Rosie]]
 
-We are lucky to have mentors who are tech professionals right here in St. Louis, we can help guide you on the path to a new hobby, interest, or career!
+In addition to our learning groups, we are rolling out our very first [[CoderGirl Project Cohort]]!!
 
-Come Join us! We meet every Wednesday @ 4240 Duncan Ave, St. Louis, MO on the 2nd floor in the Cortex Innovation Community (CIC) from 6 p.m. to 8 p.m.
+We are lucky to have mentors who are tech professionals right here in St. Louis who can help guide you on the path to a creating a new career, hobby, or business idea!
+
+Come Join us! Women of all ages, backgrounds, and skill levels are welcome! We meet every Wednesday @ 4240 Duncan Ave, St. Louis, MO on the 2nd floor in the Cortex Innovation Community (CIC) from 6 p.m. to 8 p.m.
+
+We're on social media! Check us out on Facebook, Twitter, and Instagram to stay updated on CoderGirl Happenings!
