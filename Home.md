@@ -20,6 +20,6 @@ In addition to our learning groups, we are rolling out our very first [[CoderGir
 
 We are lucky to have mentors who are tech professionals right here in St. Louis who can help guide you on the path to a creating a new career, hobby, or business idea!
 
-**Come Join us! Women of all ages, backgrounds, and skill levels are welcome! We meet every Wednesday @ 4240 Duncan Ave, St. Louis, MO on the 2nd floor in the Cortex Innovation Community (CIC) from 6 p.m. to 8 p.m.**
+**Come Join us! Women of all ages, backgrounds, and skill levels are welcome! We meet every Wednesday @ [4240 Duncan Ave, St. Louis, MO](https://www.google.com/maps/place/4240+Duncan+Ave,+St+Louis,+MO+63110/@38.6350619,-90.2517044,17z/data=!3m1!4b1!4m2!3m1!1s0x87d8b4c31c567175:0x652025198774a8e2) on the 2nd floor in the Cortex Innovation Community (CIC) from 6 p.m. to 8 p.m.**
 
 We're on social media! Check us out on [Facebook](https://www.facebook.com/codergirlstl?ref=tn_tnmn), [Twitter](https://twitter.com/LaunchCoderGirl), and [Instagram](https://instagram.com/launchcodergirl/) stay updated on CoderGirl Happenings!
