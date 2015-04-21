@@ -5,7 +5,7 @@
 
 ##### This is the place to get your fix of CoderGirl Info! #####
 
-LaunchCoderGirl is a LaunchCode community program that is an all-women's programming meet-up that provides a space for women to explore topics in programming and be supported by a community of like-minded women in tech.  We are amplifying the voice of women in this field and are dedicated to providing you them with career opportunities in technology and programming.
+LaunchCoderGirl is a LaunchCode community program that is an all-women's coding meet-up. CoderGirl provides a space for women of all skill levels to explore topics in programming and technology and be supported by a community of like-minded individuals.  This meet-up is an opportunity for women to network, learn, and create. 
 
 ### CoderGirl Topic Exploration 
 
