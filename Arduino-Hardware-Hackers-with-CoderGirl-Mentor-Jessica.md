@@ -1,0 +1,3 @@
+##what is it?##
+
+In this group, CoderGirls explore the many applications of Arduinos. Our CG Mentor, Jessica is exploring the use of the Arduino to see how it can apply to her gardening and beekeeping. There will be a CoderGirl talk and demo on Arduinos soon! Click to learn more about [Arduinos](http://www.arduino.cc/) and [microcontrollers](http://electronics.howstuffworks.com/microcontroller.htm) in general!
