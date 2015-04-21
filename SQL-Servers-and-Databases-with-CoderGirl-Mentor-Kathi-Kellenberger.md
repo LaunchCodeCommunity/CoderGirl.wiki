@@ -1,0 +1,3 @@
+##What is it?##
+
+CoderGirls in the SQL Servers and Databases group are learning the basics of servers and database management with an experienced professional in the field. Kathi Kellenberger, also known as "Aunt Kathi" has written [books](http://auntkathisql.com/publications/) about SQL and has a section on her [website](http://auntkathisql.com/resources-for-codergirl/) dedicated to helping CoderGirls learn about database management. There is a HIGH demand for Database Administrators, here's an opportunity to learn from the best!
