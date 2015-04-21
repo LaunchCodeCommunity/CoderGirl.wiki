@@ -22,4 +22,4 @@ We are lucky to have mentors who are tech professionals right here in St. Louis 
 
 Come Join us! Women of all ages, backgrounds, and skill levels are welcome! We meet every Wednesday @ 4240 Duncan Ave, St. Louis, MO on the 2nd floor in the Cortex Innovation Community (CIC) from 6 p.m. to 8 p.m.
 
-We're on social media! Check us out on [Facebook](https://www.facebook.com/codergirlstl?ref=tn_tnmn) [Twitter](https://twitter.com/LaunchCoderGirl) and [Instagram](https://instagram.com/launchcodergirl/) stay updated on CoderGirl Happenings!
+We're on social media! Check us out on [Facebook](https://www.facebook.com/codergirlstl?ref=tn_tnmn), [Twitter](https://twitter.com/LaunchCoderGirl), and [Instagram](https://instagram.com/launchcodergirl/) stay updated on CoderGirl Happenings!
