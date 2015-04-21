@@ -7,6 +7,10 @@
 
 LaunchCoderGirl is a LaunchCode community program that is an all-women's coding meet-up. CoderGirl provides a space for women of all skill levels to explore topics in programming and technology and be supported by a community of like-minded individuals.  This meet-up is an opportunity for women to network, learn, and create. 
 
+### Getting Started###
+
+Not sure where to start? Check out the [learning guide](https://www.launchcode.org/assets/LaunchCode_Learning_guide-a20277885bfedd4fee98111042a98f4e.pdf) on the LaunchCode website. This can give you some basic ideas of where to start, not to mention, our CG mentor Ryan Dowell is at the CoderGirl every week if you want to talk it out!
+
 ### CoderGirl Topic Exploration 
 
 CoderGirls are exploring a variety of topics these include but are not limited to:
