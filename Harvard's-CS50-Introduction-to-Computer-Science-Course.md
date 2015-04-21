@@ -28,11 +28,3 @@ The GDB Cheat Sheet is an attempt to present, as simply as possible, the GDB com
 * [GDB Cheat Sheet by Ben](https://docs.google.com/document/d/1PxVhi4YgptpsVFSgXOtvJg4rI7_budg89zsB7Q1NONo/edit?usp=sharing) - _PDF_
 
 
-## Contact Info
-
-Organizer: Crystal
-
-Mentors:
-* a
-* b
-* c
