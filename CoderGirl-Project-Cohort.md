@@ -12,16 +12,16 @@
 * CS50 focused project: This project is designed to incorporate the interests of the group to work on a project you would be truly invested in completing. Expect to work on a team of about 4-6 people and have 4-8 hours available outside of the CoderGirl meetup to work on the project.
    * Prerequisites:  In order for this project to be the best use of your time, you’ll need to have completed up to Problem Set 3 in [CS50](https://www.edx.org/course/introduction-computer-science-harvardx-cs50x) and watched all Lectures through Week 6.
 
-*Java Project: This project focuses on the use of Java to create a variety of applications or games. Some of the options include building a web crawler/scraper, recipe software, or simple video game. 
+* Java Project: This project focuses on the use of Java to create a variety of applications or games. Some of the options include building a web crawler/scraper, recipe software, or simple video game. 
    * Prerequisites: Understanding of variables for text, data, and arithmetic; if statement comparisons and logic, methods with and without return values; loops; and the ability to code and plan simple programs. You'll need to be able to devote 4 hours outside of the CoderGirl Meet-up to work on the project.
 
 ##Timeline##
 
-Wednesday, April 15th: CoderGirl Mentors Pitch Project Ideas
-Wednesday, April 22nd: CoderGirl Speaker Series with CG Mentor Jenny giving an intro talk about Git
-Wednesday, April 29th: CoderGirl Projects Questions Forum
-Saturday, May 9th and Sunday, May 17th: CoderGirl Project Orientation Workshops (Locations TBD)
-Wednesday, May 20th: Final Pitch of Projects and last day to decide which project you will participate in
-Wednesday, May 27th: Official CoderGirl Project Launch! 
+*Wednesday, April 15th: CoderGirl Mentors Pitch Project Ideas
+*Wednesday, April 22nd: CoderGirl Speaker Series with CG Mentor Jenny giving an intro talk about Git
+*Wednesday, April 29th: CoderGirl Projects Questions Forum
+*Saturday, May 9th and Sunday, May 17th: CoderGirl Project Orientation Workshops (Locations TBD)
+*Wednesday, May 20th: Final Pitch of Projects and last day to decide which project you will participate in
+*Wednesday, May 27th: Official CoderGirl Project Launch! 
 
-You will have from April 15th to May 27th to meet the minimal requirements to participate in the CoderGirl Project Cohort. These will cycle quarterly, so don't be discouraged if you aren't quite ready for this first one! Keep working hard and you'll be ready! *You MUST attend at least ONE of the project orientation dates in order to participate*
+You will have from April 15th to May 27th to meet the minimal requirements to participate in the CoderGirl Project Cohort. These will cycle quarterly, so don't be discouraged if you aren't quite ready for this first one! Keep working hard and you'll be ready! **You MUST attend at least ONE of the project orientation dates in order to participate.**
