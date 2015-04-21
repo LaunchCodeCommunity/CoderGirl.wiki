@@ -17,11 +17,11 @@
 
 ##Timeline##
 
-*Wednesday, April 15th: CoderGirl Mentors Pitch Project Ideas
-*Wednesday, April 22nd: CoderGirl Speaker Series with CG Mentor Jenny giving an intro talk about Git
-*Wednesday, April 29th: CoderGirl Projects Questions Forum
-*Saturday, May 9th and Sunday, May 17th: CoderGirl Project Orientation Workshops (Locations TBD)
-*Wednesday, May 20th: Final Pitch of Projects and last day to decide which project you will participate in
-*Wednesday, May 27th: Official CoderGirl Project Launch! 
+* **Wednesday, April 15th**: CoderGirl Mentors Pitch Project Ideas
+* **Wednesday, April 22nd**: CoderGirl Speaker Series with CG Mentor Jenny giving an intro talk about Git
+* **Wednesday, April 29th**: CoderGirl Projects Questions Forum
+* **Saturday, May 9th and Sunday, May 17th**: CoderGirl Project Orientation Workshops (Locations TBD)
+* **Wednesday, May 20th**: Final Pitch of Projects and last day to decide which project you will participate in
+* **Wednesday, May 27th**: Official CoderGirl Project Launch! 
 
 You will have from April 15th to May 27th to meet the minimal requirements to participate in the CoderGirl Project Cohort. These will cycle quarterly, so don't be discouraged if you aren't quite ready for this first one! Keep working hard and you'll be ready! **You MUST attend at least ONE of the project orientation dates in order to participate.**
