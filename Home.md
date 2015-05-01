@@ -13,7 +13,7 @@ Not sure where to start? Check out the [learning guide](https://www.launchcode.o
 
 ### CoderGirl Topic Exploration 
 
-CoderGirls are exploring a variety of topics these include but are not limited to:
+CoderGirls are exploring a variety of topics, these include but are not limited to:
 * [[Harvard's CS50 Introduction to Computer Science Course]]
 * [[Java with Jenny! An Introductory Course to Java with CoderGirl Mentor Jenny Brown]]
 * [[Arduino Hardware Hackers with CoderGirl Mentor Jessica]]
