@@ -2,7 +2,7 @@
 
 ###Prerequisites for all projects###
 1. Meet minimal requirements for selected project
-2. Attend at one of the CoderGirl git and github version control trainings
+2. Attend at least one of the CoderGirl git and github version control trainings
 3. Be able to dedicate time outside of the CoderGirl Meet-Up to contribute to the progress of the project
 
 ###Project groups
