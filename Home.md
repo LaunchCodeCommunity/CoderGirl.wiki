@@ -16,7 +16,7 @@ Not sure where to start? Check out the [learning guide](https://www.launchcode.o
 CoderGirls are exploring a variety of topics, these include but are not limited to:
 * [[Harvard's CS50 Introduction to Computer Science Course]]
 * [[Java with Jenny! An Introductory Course to Java with CoderGirl Mentor Jenny Brown]]
-* [[Arduino Hardware Hackers with CoderGirl Mentor Jessica]]
+* [[Arduino Hardware Hackers with CoderGirl Mentor Jessica du Maine]]
 * [[SQL Servers and Databases with CoderGirl Mentor Kathi Kellenberger]]
 * [[Web Development and Design with CoderGirl Mentors Helena, Rachel, and Rosie]]
 
