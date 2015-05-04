@@ -22,7 +22,7 @@ CoderGirls are exploring a variety of topics, these include but are not limited 
 
 In addition to our learning groups, we are rolling out our very first [[CoderGirl Project Cohort]]!!
 
-We also have regular tech talks.  Check out [presentation slides](https://github.com/LaunchCodeCommunity/CoderGirl/wiki/Presentation-Slides) for past talks.
+Every other week we have the CoderGirl Speaker Series.  Check out some [presentation slides](https://github.com/LaunchCodeCommunity/CoderGirl/wiki/Presentation-Slides) for past talks.
 
 We are lucky to have mentors who are tech professionals right here in St. Louis who can help guide you on the path to a creating a new career, hobby, or business idea!
 
