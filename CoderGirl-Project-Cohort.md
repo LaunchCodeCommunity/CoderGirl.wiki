@@ -24,4 +24,4 @@
 * **Wednesday, May 20th**: Final Pitch of Projects and last day to decide which project you will participate in
 * **Wednesday, May 27th**: Official CoderGirl Project Launch! 
 
-You will have from April 15th to May 27th to meet the minimal requirements to participate in the CoderGirl Project Cohort. These will cycle quarterly, so don't be discouraged if you aren't quite ready for this first one! Keep working hard and you'll be ready! **You MUST attend at least ONE of the project orientation dates in order to participate.**
+You will have from April 15th to May 27th to meet the minimal requirements to participate in the CoderGirl Project Cohort. These will cycle quarterly, so don't be discouraged if you aren't quite ready for this first one! Keep working hard and you'll be ready! **You MUST attend at least ONE of the project orientation dates in order to participate.** Please RSVP [here](https://docs.google.com/forms/d/1ZutIJi0JJjts99MpYZGjKGx24U1hhVtBjqPSHueyNyo/viewform) today!
