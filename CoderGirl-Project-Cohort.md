@@ -20,7 +20,7 @@
 * **Wednesday, April 15th**: CoderGirl Mentors Pitch Project Ideas
 * **Wednesday, April 22nd**: CoderGirl Speaker Series with CG Mentor Jenny giving an intro talk about Git
 * **Wednesday, April 29th**: CoderGirl Projects Questions Forum
-* **Saturday, May 9th and Sunday, May 17th**: CoderGirl Project Orientation Workshops (Locations TBD)
+* **Saturday, May 9th and Sunday, May 17th 9:30 a.m. to 4 p.m.**: CoderGirl Project Orientation Workshops 5/9 @ [TechArtista](https://www.google.com/maps/dir/''/techartista/data=!4m5!4m4!1m0!1m2!1m1!1s0x87d8b4d507ff2b93:0x61a11dc3fd68ca43?sa=X&ei=_OtHVf34B8HEsAXw1oCgAg&ved=0CHsQ9RcwEA) and 5/17 @ the [CIC@CET](https://www.google.com/maps/dir/''/cic@cet+google+maps/data=!4m5!4m4!1m0!1m2!1m1!1s0x87d8b4c12241c5b3:0x1038b56520109c1d?sa=X&ei=R-xHVdPmJ8zcsAXN2IHQCw&ved=0CHcQ9RcwDA)
 * **Wednesday, May 20th**: Final Pitch of Projects and last day to decide which project you will participate in
 * **Wednesday, May 27th**: Official CoderGirl Project Launch! 
 
