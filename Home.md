@@ -20,7 +20,7 @@ CoderGirls are exploring a variety of topics, these include but are not limited 
 * [[SQL Servers and Databases with CoderGirl Mentor Kathi Kellenberger]]
 * [[Web Development and Design with CoderGirl Mentors Helena, Rachel, and Rosie]]
 
-In addition to our learning groups, we are rolling out our very first [[CoderGirl Project Cohort]]!!
+In addition to our learning groups, we are rolling out our very first [[CoderGirl Project Cohort]] for team projects!!
 
 Every other week we have the CoderGirl Speaker Series.  Check out some [presentation slides](https://github.com/LaunchCodeCommunity/CoderGirl/wiki/Presentation-Slides) for past talks.
 
