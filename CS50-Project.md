@@ -1,6 +1,10 @@
+
+
+## Members
+
 ## Requirements
-* blah
-* blah
+* CS50 PSet 3
+* Week 6 Lecture
 
 # Timeline
 
