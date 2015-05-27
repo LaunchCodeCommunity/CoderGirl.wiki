@@ -2,4 +2,4 @@ The CoderGirl Speaker Series happens every other Wednesday at CoderGirl. Present
 
 [Learning Git](https://dl.dropboxusercontent.com/u/48955073/LaunchCode/What_is_Git.pdf) by Jenny Brown
 
-
+[Team Projects Orientation](https://dl.dropboxusercontent.com/u/48955073/LaunchCode/Team%20Projects%20Slides.pdf)
