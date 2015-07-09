@@ -7,3 +7,4 @@ Helpful Resources include:
 * [Free Code Camp](http://freecodecamp.com)
 * [Codeacademy](http://www.codecademy.com/)
 * [w3schools](http://www.w3schools.com/)
+* [Khan Academy](https://www.khanacademy.org/computing/computer-programming/html-css)
