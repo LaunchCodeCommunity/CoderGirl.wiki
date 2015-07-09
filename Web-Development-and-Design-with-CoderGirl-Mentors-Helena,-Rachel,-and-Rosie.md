@@ -6,3 +6,4 @@ Helpful Resources include:
 * [HTML dog](http://htmldog.com/)
 * [Free Code Camp](http://freecodecamp.com)
 * [Codeacademy](http://www.codecademy.com/)
+* [w3schools](http://www.w3schools.com/)
