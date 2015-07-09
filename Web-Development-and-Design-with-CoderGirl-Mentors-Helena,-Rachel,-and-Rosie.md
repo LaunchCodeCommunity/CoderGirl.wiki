@@ -4,5 +4,5 @@ The CoderGirl Web Development and Design group is focused on women understanding
 
 Helpful Resources include:
 * [HTML dog](http://htmldog.com/)
-* [Free Code Camp](freecodecamp.com)
+* [Free Code Camp](http://freecodecamp.com)
 * [Codeacademy](http://www.codecademy.com/)
