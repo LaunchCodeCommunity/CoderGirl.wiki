@@ -1,5 +1,7 @@
 The CoderGirl Speaker Series happens every other Wednesday at CoderGirl. Presentation Slides from past talks are listed below.
 
+[Considering People with Disabilities: How Different Technologies Interpret your Code](http://www.slideshare.net/November_A11y/codergirl-ltinclusive) by November Samnee
+
 [Beginner's Guide To Ruby](https://www.dropbox.com/s/m4sl8pde6cm329r/BeginnersGuideToRubySchaefer.pdf?dl=0) by Cheryl Gore Schaefer
 
 [Learning Git](https://dl.dropboxusercontent.com/u/48955073/LaunchCode/What_is_Git.pdf) by Jenny Brown
