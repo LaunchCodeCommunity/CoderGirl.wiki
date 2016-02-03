@@ -19,6 +19,7 @@ CoderGirls are exploring a variety of topics, these include but are not limited 
 * [[Arduino Hardware Hackers with CoderGirl Mentor Jessica du Maine]]
 * [[SQL Servers and Databases with CoderGirl Mentor Kathi Kellenberger]]
 * [[Web Development and Design with CoderGirl Mentors Helena, Rachel, and Rosie]]
+* [C#/.NET with CoderGirl Mentor Scott Spradlin]
 
 In addition to our learning groups, we are rolling out our very first [[CoderGirl Project Cohort]] for team projects!!
 
@@ -26,6 +27,6 @@ Every other week we have the [CoderGirl Speaker Series](https://github.com/Launc
 
 We are lucky to have mentors who are tech professionals right here in St. Louis who can help guide you on the path to a creating a new career, hobby, or business idea!
 
-**Come join us! Women of all ages, backgrounds, and skill levels are welcome! We meet every Wednesday @ [the LaunchCode Mentor Center at 4811 Delmar Blvd St. Louis, MO 63108](https://www.google.com/maps/place/LaunchCode+Mentor+Center/@38.6514963,-90.2595345,15z/data=!4m2!3m1!1s0x0:0x46ba750d4f6e9fe1)from 6 p.m. to 8 p.m.**
+**Come join us! Women of all ages, backgrounds, and skill levels are welcome! We meet every Wednesday @ [the LaunchCode Mentor Center at 4811 Delmar Blvd St. Louis, MO 63108](https://www.google.com/maps/place/LaunchCode+Mentor+Center/@38.6514963,-90.2595345,15z/data=!4m2!3m1!1s0x0:0x46ba750d4f6e9fe1) from 6 p.m. to 8 p.m.**
 
 We're on social media! Check us out on [Facebook](https://www.facebook.com/codergirlstl?ref=tn_tnmn), [Twitter](https://twitter.com/LaunchCoderGirl), and [Instagram](https://instagram.com/launchcodergirl/) stay updated on CoderGirl Happenings!
