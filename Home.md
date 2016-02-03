@@ -26,6 +26,6 @@ Every other week we have the [CoderGirl Speaker Series](https://github.com/Launc
 
 We are lucky to have mentors who are tech professionals right here in St. Louis who can help guide you on the path to a creating a new career, hobby, or business idea!
 
-**Come join us! Women of all ages, backgrounds, and skill levels are welcome! We meet every Wednesday @ [4240 Duncan Ave, St. Louis, MO 63110](https://www.google.com/maps/place/4240+Duncan+Ave,+St+Louis,+MO+63110/@38.6350619,-90.2517044,17z/data=!3m1!4b1!4m2!3m1!1s0x87d8b4c31c567175:0x652025198774a8e2) on the 2nd floor in the Cambridge Innovation Community (CIC) from 6 p.m. to 8 p.m.**
+**Come join us! Women of all ages, backgrounds, and skill levels are welcome! We meet every Wednesday @ [the LaunchCode Mentor Center at 4811 Delmar Blvd St. Louis, MO 63108](https://www.google.com/maps/place/LaunchCode+Mentor+Center/@38.6514963,-90.2595345,15z/data=!4m2!3m1!1s0x0:0x46ba750d4f6e9fe1)from 6 p.m. to 8 p.m.**
 
 We're on social media! Check us out on [Facebook](https://www.facebook.com/codergirlstl?ref=tn_tnmn), [Twitter](https://twitter.com/LaunchCoderGirl), and [Instagram](https://instagram.com/launchcodergirl/) stay updated on CoderGirl Happenings!
