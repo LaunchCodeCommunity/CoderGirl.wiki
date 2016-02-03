@@ -19,7 +19,7 @@ CoderGirls are exploring a variety of topics, these include but are not limited 
 * [[Arduino Hardware Hackers with CoderGirl Mentor Jessica du Maine]]
 * [[SQL Servers and Databases with CoderGirl Mentor Kathi Kellenberger]]
 * [[Web Development and Design with CoderGirl Mentors Helena, Rachel, and Rosie]]
-* [C#/.NET with CoderGirl Mentor Scott Spradlin]
+* C#/.NET with CoderGirl Mentor Scott Spradlin
 
 In addition to our learning groups, we are rolling out our very first [[CoderGirl Project Cohort]] for team projects!!
 
